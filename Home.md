@@ -1,0 +1,1 @@
+Welcome to the BitTaka wiki!BitTaka Brings Us a new way of Bangladeshi Crypto Currency. Because, to Go Outer Side of Planet, There were Need a currency, Crypto Makes it Possible.So, We have To Develop This Extensively.
